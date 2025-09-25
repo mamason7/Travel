@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>TravelFit — AI-Powered Travel & Fitness Services</title>
+  <meta name="description" content="TravelFit: AI-assisted travel content, fitness programs for travelers, and done-for-you services to help small businesses scale." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--accent:#0ea5a3;--dark:#0f172a;--muted:#6b7280}
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial}
+    body{color:#0b1220;background:linear-gradient(180deg,#ffffff 0%,#f7fafc 100%)}
+    .container{max-width:1100px;margin:0 auto;padding:28px}
+    header{display:flex;align-items:center;justify-content:space-between;padding:12px 0}
+    .logo{display:flex;gap:10px;align-items:center}
+    .logo .mark{width:44px;height:44px;border-radius:8px;background:linear-gradient(135deg,var(--accent),#06b6d4);display:flex;align-items:center;justify-content:center;color:white;font-weight:700}
+    nav a{margin-left:18px;color:var(--dark);text-decoration:none;font-weight:600}
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:32px;align-items:center;padding:40px 0}
+    .hero h1{font-size:32px;margin:0 0 12px}
+    .hero p{color:var(--muted);margin:0 0 18px}
+    .cta{display:flex;gap:12px}
+    .btn{padding:12px 16px;border-radius:10px;border:0;font-weight:700;cursor:pointer}
+    .btn-primary{background:var(--accent);color:white}
+    .card{background:white;border-radius:12px;padding:18px;box-shadow:0 6px 18px rgba(12,15,20,0.06)}
+    .services{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
+    .service h3{margin:8px 0 6px}
+    .features{display:flex;gap:12px;flex-wrap:wrap;margin-top:10px}
+    .feature{background:#eef7f7;padding:8px 10px;border-radius:999px;font-size:13px}
+    .portfolio{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}
+    .portfolio img{width:100%;height:140px;object-fit:cover;border-radius:8px}
+    .pricing{display:flex;gap:12px;margin-top:18px}
+    .price{flex:1;padding:18px;border-radius:10px;background:white}
+    footer{padding:36px 0;color:var(--muted);font-size:14px}
+    @media(max-width:900px){
+      .hero{grid-template-columns:1fr;}
+      .services{grid-template-columns:repeat(2,1fr)}
+      .portfolio{grid-template-columns:repeat(2,1fr)}
+    }
+    @media(max-width:560px){
+      header{flex-direction:column;align-items:flex-start}
+      nav a{margin-left:10px}
+      .services{grid-template-columns:1fr}
+      .portfolio{grid-template-columns:1fr}
+      .hero h1{font-size:24px}
+    }
+    /* simple contact form styles */
+    form input,form textarea{width:100%;padding:10px;border:1px solid #e6eef0;border-radius:8px;margin-top:8px}
+    form button{margin-top:10px}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">
+        <div class="mark">TF</div>
+        <div>
+          <div style="font-weight:700">TravelFit</div>
+          <div style="font-size:12px;color:var(--muted)">AI-powered travel & fitness</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#services">Services</a>
+        <a href="#work">Work</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div>
+        <h1>AI-assisted content & services for travelers, clinics, and small businesses</h1>
+        <p>We use AI speed + human polish to deliver blog posts, social media packs, email funnels, and fitness programs tailored for active travelers. Fast turnaround. Low cost. Real results.</p>
+        <div class="cta">
+          <button class="btn btn-primary" onclick="location.href='#contact'">Get a Quote</button>
+          <button class="btn" onclick="location.href='#pricing'">See Pricing</button>
+        </div>
+
+        <div class="card" style="margin-top:18px">
+          <strong>Quick wins</strong>
+          <div class="features">
+            <span class="feature">3–5 day delivery</span>
+            <span class="feature">AI-first, human-reviewed</span>
+            <span class="feature">Low monthly retainers</span>
+          </div>
+        </div>
+      </div>
+
+      <aside>
+        <div class="card">
+          <h3>Starter Package</h3>
+          <p style="color:var(--muted);margin:6px 0 12px">Perfect for solo entrepreneurs & small clinics</p>
+          <ul style="margin:0 0 12px 18px;color:var(--dark)">
+            <li>4 blog posts / month (800–1,000 words)</li>
+            <li>12 social captions + 6 AI images</li>
+            <li>1 email welcome series</li>
+          </ul>
+          <div style="display:flex;justify-content:space-between;align-items:center">
+            <div style="font-weight:700">From $499 / month</div>
+            <button class="btn btn-primary" onclick="location.href='#contact'">Start</button>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <section id="services">
+      <h2 style="margin:8px 0 6px">Services</h2>
+      <p style="color:var(--muted);margin:0 0 12px">Select a proven AI-assisted service — we customize for travel brands, clinics, and creators.</p>
+
+      <div class="services">
+        <div class="card service">
+          <h3>Content & Blogging</h3>
+          <p style="color:var(--muted);margin:0">SEO-first articles, travel guides, and optimized blog funnels.</p>
+        </div>
+        <div class="card service">
+          <h3>Social Media Packs</h3>
+          <p style="color:var(--muted);margin:0">Short-form video scripts, captions, and AI images for TikTok/IG.</p>
+        </div>
+        <div class="card service">
+          <h3>Fitness Programs</h3>
+          <p style="color:var(--muted);margin:0">Travel-friendly workouts, recovery plans, and PT-ready handouts.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="work" style="margin-top:26px">
+      <h2 style="margin:8px 0 6px">Recent Work</h2>
+      <p style="color:var(--muted);margin:0 0 12px">Samples generated with AI + human edit — click any to preview (placeholders).</p>
+      <div class="portfolio">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1400&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="sample-1">
+        <img src="https://images.unsplash.com/photo-1546484959-fcfadf0f4a0a?q=80&w=1400&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="sample-2">
+        <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?q=80&w=1400&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="sample-3">
+      </div>
+    </section>
+
+    <section id="pricing">
+      <h2 style="margin:8px 0 6px">Pricing</h2>
+      <p style="color:var(--muted);margin:0 0 12px">Simple transparent rates — custom quotes available for larger projects.</p>
+      <div class="pricing">
+        <div class="price card">
+          <h3>One-off</h3>
+          <p style="margin:6px 0;color:var(--muted)">Single blog, landing page, or campaign asset</p>
+          <div style="font-size:18px;font-weight:700">$99+</div>
+        </div>
+        <div class="price card">
+          <h3>Starter</h3>
+          <p style="margin:6px 0;color:var(--muted)">Best for creators & small clinics</p>
+          <div style="font-size:18px;font-weight:700">$499 / month</div>
+        </div>
+        <div class="price card">
+          <h3>Growth</h3>
+          <p style="margin:6px 0;color:var(--muted)">For small businesses growing traffic and leads</p>
+          <div style="font-size:18px;font-weight:700">$1,299 / month</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" style="margin-top:26px">
+      <h2>Contact</h2>
+      <p style="color:var(--muted);margin:0 0 12px">Tell us about your project — we'll reply within 48 hours.</p>
+
+      <div style="display:grid;grid-template-columns:1fr 360px;gap:18px">
+        <div>
+          <form id="contactForm" onsubmit="handleSubmit(event)">
+            <label>Name</label>
+            <input required id="name" placeholder="Your name">
+            <label>Email</label>
+            <input required id="email" type="email" placeholder="you@domain.com">
+            <label>Project brief</label>
+            <textarea required id="message" rows="6" placeholder="Short description of your project and budget"></textarea>
+            <button class="btn btn-primary" type="submit">Send Message</button>
+            <div id="formStatus" style="margin-top:10px;color:var(--muted)"></div>
+          </form>
+        </div>
+
+        <aside class="card">
+          <h3>Contact details</h3>
+          <p style="margin:6px 0;color:var(--muted)">Email: <a href="mailto:hello@travelfit.example">hello@travelfit.example</a></p>
+          <p style="margin:6px 0;color:var(--muted)">Timezone: CST (Chicago)</p>
+          <p style="margin:6px 0;color:var(--muted)">Typical reply: within 48 hours</p>
+        </aside>
+      </div>
+    </section>
+
+    <footer style="margin-top:34px">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+        <div>© <span id="year"></span> TravelFit — AI-assisted services</div>
+        <div style="color:var(--muted)">Built for pilots & PTs who travel</div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    function handleSubmit(e){
+      e.preventDefault();
+      var name = document.getElementById('name').value;
+      var email = document.getElementById('email').value;
+      var message = document.getElementById('message').value;
+      var status = document.getElementById('formStatus');
+      // simple mailto fallback
+      var subject = encodeURIComponent('New inquiry from ' + name);
+      var body = encodeURIComponent('Name: ' + name + '\nEmail: ' + email + '\n\n' + message);
+      window.location.href = 'mailto:hello@travelfit.example?subject=' + subject + '&body=' + body;
+      status.textContent = 'Opening email client...';
+    }
+  </script>
+</body>
+</html>
